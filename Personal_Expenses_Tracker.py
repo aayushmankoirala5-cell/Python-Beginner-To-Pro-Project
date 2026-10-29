@@ -236,6 +236,10 @@ def Personal_Expenses_Tracker_Application():
                     print(f"You choice {Expenses_catagories[index]}")
     
                     expeses  = float(input("Enter the Expeses :"))
+                    
+                    if expeses <= 0:
+                        print(f"Added amount must be greater than 0 ,{expeses} :{emoji['wrong']}")
+                        
     
                     Total_expenses += expeses
      
