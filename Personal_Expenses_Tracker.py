@@ -129,7 +129,7 @@ def Personal_Expenses_Tracker_Application():
             Show_Income_catagories()
             line()
             linebreaker()
-            catagory = input(f"Enter the Catagorty you want to Add in INCOME :(type  Exit  to stop ) ")
+            catagory = input(f"Enter the Catagorty you want to Add in INCOME (type  Exit  to stop ) :  ")
 
             if catagory.lower() =="exit":
                 break
@@ -172,7 +172,7 @@ def Personal_Expenses_Tracker_Application():
                     print(f"Please select the Catagories(type exit to stop)")
                     Show_Income_catagories()
     
-                    choice = input("Enter the catagories : 1 2 3 ...(type exit to stop :")
+                    choice = input("Enter the catagories : 1 2 3 ...(type exit to stop ): ")
     
                     if choice.lower() == "exit":
                         print("Program Terminated :")
@@ -188,7 +188,7 @@ def Personal_Expenses_Tracker_Application():
                             print("Invaild choice")
                             continue
     
-                        print(f"You choice{Income_catagories[index]} ")
+                        print(f"You choice :{Income_catagories[index]} ")
     
                         added_money = float(input("Enter the Money you want to add : "))
     
@@ -206,7 +206,7 @@ def Personal_Expenses_Tracker_Application():
     
                        
     
-                       
+
 
     def Add_Expenses():
         nonlocal Total_expenses
